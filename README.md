@@ -14,6 +14,10 @@ Pokémon Adventure Time is route stop 6 in Pokemon MuseAi Community by Git-FED. 
 
 ![Pokémon Adventure Time cover](assets/cover.svg)
 
+## Gallery
+
+![Pokémon Adventure Time gallery card](assets/gallery.svg)
+
 Patch-only when available. Bring your own clean game copy. No ROM is hosted or included in this repository.
 
 ## Release
